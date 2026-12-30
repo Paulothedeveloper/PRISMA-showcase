@@ -4,10 +4,11 @@
 
 # PRISMA
 
-**gerenciador de mídia e estúdio de áudio para editores e criadores.** Software desktop (Windows e macOS) e plugin nativo para o DaVinci Resolve. Indexa dezenas de milhares de arquivos localmente, com waveform interativo, FX com Pad XY, fontes online (Artlist, Epidemic Sound, MyInstants), baixador integrado e plugin dentro do Resolve.
+**gerenciador de mídia e estúdio de áudio para editores e criadores.** Software desktop (Windows; macOS ainda não tem instalador) e plugin nativo para o DaVinci Resolve. Indexa dezenas de milhares de arquivos localmente, com waveform interativo, FX com Pad XY, fontes online (MyInstants, Openverse, Freesound, Pixabay e outras), baixador integrado e plugin dentro do Resolve.
 
 Este repositório é uma **vitrine aberta**: capturas reais da interface e a descrição dos recursos. Não tem código-fonte do app.
 
+- **[Baixar o PRISMA 0.9.374 para Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)** (gratuito)
 - Releases: <https://github.com/Paulothedeveloper/PRISMA-showcase/releases>
 - Site: <https://paulocodex.com/prisma>
 - Página: <https://paulothedeveloper.github.io/PRISMA-showcase/>
@@ -28,33 +29,39 @@ Capturas reais do plugin dentro do DaVinci Resolve. A primeira usa sons de exemp
 
 O PRISMA é **gratuito** e de **código fechado**. Este repositório público é só a vitrine e a aba **Releases**.
 
-Os instaladores ficam na aba [Releases](https://github.com/Paulothedeveloper/PRISMA-showcase/releases) quando uma versão estiver publicada.
+Sem chave, sem cadastro e sem prazo: todos os recursos vêm liberados.
+
+**Baixar:** [PRISMA-0.9.374-win-x64-setup.exe](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe) (veja a [release v0.9.374](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/v0.9.374); confira o SHA256 em `SHA256SUMS.txt`).
+
+**Requisitos:** Windows 10 ou 11, 64 bits, com o WebView2 (já vem no Windows 11). O instalador ainda não tem assinatura digital, então o Windows SmartScreen pode avisar: use "Mais informações" e "Executar assim mesmo". Para as fontes online que pedem chave de API (Giphy, Pixabay, Pexels e outras), você coloca a sua, gratuita, em Configurações. A versão para macOS ainda não foi gerada.
 
 ## Recursos
 
 - **Acervo local:** Indexa dezenas de milhares de arquivos no seu computador e acha tudo por nome, pasta, duração ou BPM.
 - **Waveform interativo:** Veja a onda, clique para navegar, defina entrada e saída e ouça antes de usar.
 - **FX com Pad XY:** Pad XY, presets e ajustes rápidos de pitch, volume, corte e reverb para testar o som antes de inserir.
-- **Fontes online:** Navegue por Artlist, Epidemic Sound e MyInstants dentro do mesmo painel.
+- **Fontes online:** Navegue por MyInstants, Openverse, Freesound, Pixabay e outras fontes dentro do mesmo painel.
 - **Baixador integrado:** Baixe áudio por link direto para a pasta do seu acervo, pronto para ouvir e inserir.
 - **Plugin nativo para o Resolve:** Use o PRISMA dentro do DaVinci Resolve e insira o áudio no Playhead da sua timeline.
 
 ## Privacidade
 
-Seu acervo é indexado no seu computador e seus arquivos de mídia não são enviados. As fontes online (Artlist, Epidemic Sound, MyInstants) só são acessadas quando você as abre.
+Seu acervo é indexado no seu computador e seus arquivos de mídia não são enviados. As fontes online (MyInstants, Openverse, Freesound, Pixabay e outras) só são acessadas quando você as abre.
 
 ## Sobre as imagens
 
 - Capturas reais do plugin do PRISMA no DaVinci Resolve (sons de exemplo na primeira tela).
 - O nome da timeline na segunda captura foi desfocado.
+- A segunda captura é da instalação do autor e mostra Artlist e Epidemic Sound, que são da conta pessoal dele e não vêm na versão pública.
 - Identidade visual da vitrine: PauloCodex. A fonte Alça e o logo pertencem ao kit da marca PauloCodex (uso só nesta vitrine); a fonte Onest é OFL (`docs/fonts/OFL.txt`).
 
 ---
 
 ## English
 
-**PRISMA** is a desktop app (Windows and macOS) with a native plugin for DaVinci Resolve: a high-performance media manager and audio studio for editors and creators. It indexes tens of thousands of files locally and offers an interactive waveform, FX with an XY pad, online sources (Artlist, Epidemic Sound, MyInstants), a built-in downloader and a native Resolve plugin.
+**PRISMA** is a desktop app (Windows and macOS) with a native plugin for DaVinci Resolve: a high-performance media manager and audio studio for editors and creators. It indexes tens of thousands of files locally and offers an interactive waveform, FX with an XY pad, online sources (MyInstants, Openverse, Freesound, Pixabay and more), a built-in downloader and a native Resolve plugin.
 
-- Free. Closed-source: this public repo is only the showcase and the Releases tab.
+- Free, no license key. Closed-source: this public repo is only the showcase and the Releases tab.
+- **[Download PRISMA 0.9.374 for Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)**. Requires Windows 10/11 x64 with WebView2. The installer is not code-signed yet (SmartScreen may warn). Web sources that need an API key use your own free key (Settings). No macOS build yet.
 - Page: <https://paulothedeveloper.github.io/PRISMA-showcase/>
 - Contact: contato@paulocodex.com
