@@ -56,6 +56,8 @@ nav a:hover,nav a:focus-visible{border-bottom-color:var(--azul)}
 .fact ul{padding-left:1.1em}
 .gallery{display:flex;gap:22px;overflow-x:auto;padding:14px 4px 28px;scroll-snap-type:x mandatory}
 .gallery figure{flex:0 0 min(88%,760px);scroll-snap-align:start}
+#celular .gallery{margin-bottom:18px}
+#celular .gallery figure{flex-basis:min(68%,290px)}
 .gallery button{all:unset;cursor:zoom-in;display:block;width:100%}
 .gallery button:focus-visible{outline:4px solid var(--azul);outline-offset:4px}
 .gallery figcaption{margin-top:12px;font-weight:600;font-size:.92rem;color:var(--escuro)}
@@ -212,6 +214,11 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  <div class="wrap">
   <h2 class="alca">PRISMA no <span data-selecao>celular</span></h2>
   <p>O PRISMA Baixador é o aplicativo Android do PRISMA: salva o vídeo ou o áudio de um link direto na galeria. Tudo roda no aparelho.</p>
+  <div class="gallery" role="list">
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/05-celular-inicio.jpg" data-alt="Aplicativo: tela inicial"><div class="win"><img loading="lazy" src="img/capturas/05-celular-inicio.jpg" alt="PRISMA no Android com o campo para colar o link, a escolha entre vídeo e áudio e a qualidade" width="720" height="1469"></div></button><figcaption>Tela inicial</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/06-celular-link.jpg" data-alt="Aplicativo: link colado, pronto para baixar"><div class="win"><img loading="lazy" src="img/capturas/06-celular-link.jpg" alt="PRISMA no Android com um link colado e o botão Baixar ligado" width="720" height="1469"></div></button><figcaption>Link colado, pronto para baixar</figcaption></figure>
+   <figure role="listitem" data-reveal><button type="button" data-src="img/capturas/07-celular-salvo.jpg" data-alt="Aplicativo: vídeo salvo na galeria"><div class="win"><img loading="lazy" src="img/capturas/07-celular-salvo.jpg" alt="PRISMA no Android avisando que o vídeo foi salvo na galeria" width="720" height="1469"></div></button><figcaption>Vídeo salvo na galeria</figcaption></figure>
+  </div>
   <div class="grid">
    <div class="card" data-reveal><h3>1. Baixe o APK</h3><p>Na dúvida, escolha o arquivo universal. Precisa do Android 8 ou mais novo.</p></div>
    <div class="card" data-reveal><h3>2. Permita a instalação</h3><p>Abra o arquivo no celular e aceite instalar. Ele não está na Play Store, por isso o Android pergunta.</p></div>

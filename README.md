@@ -49,6 +49,10 @@ Sem chave, sem cadastro e sem prazo: todos os recursos vêm liberados.
 
 O **PRISMA Baixador** salva o vídeo ou o áudio de um link direto na galeria. Tudo roda no aparelho.
 
+<img src="assets/capturas/05-celular-inicio.jpg" width="240" alt="PRISMA no Android com o campo para colar o link, a escolha entre vídeo e áudio e a qualidade">
+<img src="assets/capturas/06-celular-link.jpg" width="240" alt="PRISMA no Android com um link colado e o botão Baixar ligado">
+<img src="assets/capturas/07-celular-salvo.jpg" width="240" alt="PRISMA no Android avisando que o vídeo foi salvo na galeria">
+
 1. Baixe o [APK universal](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk). Os arquivos menores, por tipo de aparelho, e o SHA256 estão na [release do Android](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/android-v1.4.0).
 2. Abra o arquivo no celular e permita a instalação.
 3. Cole o link no aplicativo, ou use Compartilhar em outro aplicativo, e escolha vídeo ou áudio.
