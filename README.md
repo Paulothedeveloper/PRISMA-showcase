@@ -59,7 +59,7 @@ Seu acervo é indexado no seu computador e seus arquivos de mídia não são env
 
 ## English
 
-**PRISMA** is a desktop app (Windows and macOS) with a native plugin for DaVinci Resolve: a high-performance media manager and audio studio for editors and creators. It indexes tens of thousands of files locally and offers an interactive waveform, FX with an XY pad, online sources (MyInstants, Openverse, Freesound, Pixabay and more), a built-in downloader and a native Resolve plugin.
+**PRISMA** is a desktop app for Windows (no macOS installer yet) with a native plugin for DaVinci Resolve: a high-performance media manager and audio studio for editors and creators. It indexes tens of thousands of files locally and offers an interactive waveform, FX with an XY pad, online sources (MyInstants, Openverse, Freesound, Pixabay and more), a built-in downloader and a native Resolve plugin.
 
 - Free, no license key. Closed-source: this public repo is only the showcase and the Releases tab.
 - **[Download PRISMA 0.9.374 for Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)**. Requires Windows 10/11 x64 with WebView2. The installer is not code-signed yet (SmartScreen may warn). Web sources that need an API key use your own free key (Settings). No macOS build yet.
