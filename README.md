@@ -4,7 +4,7 @@
 
 # PRISMA
 
-**gerenciador de mídia e estúdio de áudio para editores e criadores.** Software desktop (Windows; macOS ainda não tem instalador) plugin nativo para o DaVinci Resolve e aplicativo Android. Indexa dezenas de milhares de arquivos localmente, com waveform interativo, FX com Pad XY, fontes online (MyInstants, Openverse, Freesound, Pixabay e outras), baixador integrado e plugin dentro do Resolve.
+**gerenciador de mídia e estúdio de áudio para editores e criadores.** O PRISMA é programa para Windows, plugin nativo para o DaVinci Resolve e aplicativo Android. A versão para macOS vem no futuro. Indexa dezenas de milhares de arquivos localmente, com waveform interativo, FX com Pad XY, fontes online (MyInstants, Openverse, Freesound, Pixabay e outras), baixador integrado e plugin dentro do Resolve.
 
 Este repositório é uma **vitrine aberta**: capturas reais da interface e a descrição dos recursos. Não tem código-fonte do app.
 
@@ -30,7 +30,7 @@ Sem chave, sem cadastro e sem prazo: todos os recursos vêm liberados.
 
 **Baixar:** [PRISMA-0.9.374-win-x64-setup.exe](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe) (veja a [release v0.9.374](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/v0.9.374); confira o SHA256 em `SHA256SUMS.txt`).
 
-**Requisitos:** Windows 10 ou 11, 64 bits, com o WebView2 (já vem no Windows 11). O instalador ainda não tem assinatura digital, então o Windows SmartScreen pode avisar: use "Mais informações" e "Executar assim mesmo". Para as fontes online que pedem chave de API (Giphy, Pixabay, Pexels e outras), você coloca a sua, gratuita, em Configurações. A versão para macOS ainda não foi gerada.
+**Requisitos:** Windows 10 ou 11, 64 bits, com o WebView2 (já vem no Windows 11). O instalador ainda não tem assinatura digital, então o Windows SmartScreen pode avisar: use "Mais informações" e "Executar assim mesmo". Para as fontes online que pedem chave de API (Giphy, Pixabay, Pexels e outras), você coloca a sua, gratuita, em Configurações. A versão para macOS vem no futuro.
 
 ## PRISMA no celular (Android)
 
@@ -64,10 +64,10 @@ Seu acervo é indexado no seu computador e seus arquivos de mídia não são env
 
 ## English
 
-**PRISMA** is a desktop app for Windows (no macOS installer yet) with a native plugin for DaVinci Resolve: a high-performance media manager and audio studio for editors and creators. It indexes tens of thousands of files locally and offers an interactive waveform, FX with an XY pad, online sources (MyInstants, Openverse, Freesound, Pixabay and more), a built-in downloader and a native Resolve plugin.
+**PRISMA** is a desktop app for Windows, a native plugin for DaVinci Resolve and an Android app (macOS planned for the future): a high-performance media manager and audio studio for editors and creators. It indexes tens of thousands of files locally and offers an interactive waveform, FX with an XY pad, online sources (MyInstants, Openverse, Freesound, Pixabay and more), a built-in downloader and a native Resolve plugin.
 
 - Free, no license key. Closed-source: this public repo is only the showcase and the Releases tab.
-- **[Download PRISMA 0.9.374 for Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)**. Requires Windows 10/11 x64 with WebView2. The installer is not code-signed yet (SmartScreen may warn). Web sources that need an API key use your own free key (Settings). No macOS build yet.
+- **[Download PRISMA 0.9.374 for Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)**. Requires Windows 10/11 x64 with WebView2. The installer is not code-signed yet (SmartScreen may warn). Web sources that need an API key use your own free key (Settings). macOS is planned for the future.
 - **[Download PRISMA Baixador 1.4.0 for Android](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk)** (Android 8+, free companion app that saves video or audio from a link).
 - Page: <https://paulothedeveloper.github.io/PRISMA-showcase/>
 - Contact: contato@paulocodex.com
