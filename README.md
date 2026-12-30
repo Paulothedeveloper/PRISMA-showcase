@@ -9,6 +9,7 @@
 Este repositório é uma **vitrine aberta**: capturas reais da interface e a descrição dos recursos. Não tem código-fonte do app.
 
 - **[Baixar o PRISMA 0.9.374 para Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)** (gratuito)
+- **[Baixar o plugin do DaVinci Resolve 0.9.374](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-DaVinci-Setup-0.9.374.exe)** (gratuito, pede o DaVinci Resolve Studio)
 - **[Baixar o PRISMA Baixador 1.4.0 para Android](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk)** (gratuito)
 - Releases: <https://github.com/Paulothedeveloper/PRISMA-showcase/releases>
 - Site: <https://paulocodex.com/prisma>
@@ -80,6 +81,7 @@ Seu acervo é indexado no seu computador e seus arquivos de mídia não são env
 
 - Free, no license key. Closed-source: this public repo is only the showcase and the Releases tab.
 - **[Download PRISMA 0.9.374 for Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)**. Requires Windows 10/11 x64 with WebView2. The installer is not code-signed yet (SmartScreen may warn). Web sources that need an API key use your own free key (Settings). macOS is planned for the future.
+- **[Download the DaVinci Resolve plugin 0.9.374](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-DaVinci-Setup-0.9.374.exe)** (free, requires DaVinci Resolve Studio)
 - **[Download PRISMA Baixador 1.4.0 for Android](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk)** (Android 8+, free companion app that saves video or audio from a link).
 - Page: <https://paulothedeveloper.github.io/PRISMA-showcase/>
 - Contact: contato@paulocodex.com
