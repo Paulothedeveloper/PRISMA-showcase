@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRISMA: gerenciador de mídia e estúdio de áudio com plugin para DaVinci Resolve</title>
+<meta name="description" content="PRISMA: software desktop (Windows e macOS) e plugin nativo para DaVinci Resolve. Gerenciador de mídia e estúdio de áudio que indexa dezenas de milhares de arquivos localmente. Grátis, código fechado.">
+<meta property="og:title" content="PRISMA: gerenciador de mídia e estúdio de áudio com plugin para DaVinci Resolve">
+<meta property="og:description" content="PRISMA: software desktop (Windows e macOS) e plugin nativo para DaVinci Resolve. Gerenciador de mídia e estúdio de áudio que indexa dezenas de milhares de arquivos localmente. Grátis, código fechado.">
+<meta property="og:image" content="img/social-preview.png">
+<meta name="theme-color" content="#E4FF30">
+<link rel="icon" href="img/favicon.svg">
+<style>
+@font-face{font-family:"Alca";src:url("fonts/Alca-variavel.ttf") format("truetype");font-weight:400;font-stretch:50% 200%;font-display:swap}
+@font-face{font-family:"Onest";src:url("fonts/Onest.ttf") format("truetype");font-weight:100 900;font-display:swap}
+:root{--amarelo:#E4FF30;--azul:#5B23FF;--escuro:#362F4F;--branco:#FFFFFF;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:400;font-size:18px;line-height:1.55;color:var(--escuro);background:var(--amarelo);-webkit-text-size-adjust:100%}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.alca{font-family:"Alca",Impact,sans-serif;font-weight:400;font-stretch:150%;text-transform:uppercase;line-height:1.05;letter-spacing:.01em;overflow-wrap:anywhere}
+h1.alca{font-size:clamp(28px,4.3vw,60px)}
+h2.alca{font-size:clamp(22px,3.4vw,44px);margin-bottom:.6em}
+h3{font-weight:800;font-size:1.15rem;margin-bottom:.3em}
+.sel{position:relative;display:inline-block;padding:.04em .2em;margin:0 .1em;border:4px solid var(--escuro)}
+.sel i{position:absolute;width:14px;height:14px;background:var(--escuro)}
+.sel i:nth-child(1){left:-9px;top:-9px}.sel i:nth-child(2){right:-9px;top:-9px}
+.sel i:nth-child(3){left:-9px;bottom:-9px}.sel i:nth-child(4){right:-9px;bottom:-9px}
+.on-dark .sel{border-color:var(--amarelo)}.on-dark .sel i{background:var(--amarelo)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(48px,8vw,104px) 0;position:relative;overflow:hidden}
+.bg-amarelo{background:var(--amarelo)}.bg-branco{background:var(--branco)}.bg-escuro{background:var(--escuro);color:var(--branco)}
+header{background:var(--amarelo);position:sticky;top:0;z-index:20;border-bottom:4px solid var(--escuro)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:76px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand img{width:150px;height:auto}
+nav{display:flex;gap:18px;margin-left:auto;font-weight:700;font-size:.95rem;flex-wrap:wrap}
+nav a{text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--azul)}
+.btn{display:inline-block;background:var(--azul);color:var(--branco);font-weight:800;text-decoration:none;padding:16px 28px;border:4px solid var(--azul);font-size:1.05rem;cursor:pointer;transition:transform .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--escuro)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:4px solid var(--azul);outline-offset:3px}
+.btn.sm{padding:10px 18px;font-size:.95rem}
+.btn.ghost{background:transparent;color:var(--escuro);border-color:var(--escuro)}
+.badge{display:inline-block;font-weight:800;font-size:.8rem;background:var(--escuro);color:var(--branco);padding:2px 8px;vertical-align:middle;margin-left:6px;letter-spacing:.04em}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.hero p.lead{font-size:clamp(18px,2vw,22px);margin:22px 0 28px;font-weight:600;max-width:34em}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.cta-note{font-size:.9rem;font-weight:600;margin-top:14px}
+.hero-shot{position:relative;justify-self:center;width:100%}
+.hero-shot .cursor{position:absolute;width:64px;left:-36px;top:58%}
+.mancha{position:absolute;right:-60px;top:0;height:100%;width:auto;pointer-events:none;z-index:0}
+.hero .wrap>*{position:relative;z-index:1}
+.win{background:var(--escuro);padding:8px;border-radius:18px}
+.win img{border-radius:11px;width:100%;height:auto;background:var(--escuro)}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.cols p+p{margin-top:1em}
+.fact{border:4px solid var(--escuro);padding:24px;background:var(--branco)}
+.fact ul{padding-left:1.1em}
+.gallery{display:flex;gap:22px;overflow-x:auto;padding:14px 4px 28px;scroll-snap-type:x mandatory}
+.gallery figure{flex:0 0 clamp(280px,44vw,520px);scroll-snap-align:start}
+.gallery button{all:unset;cursor:zoom-in;display:block;width:100%}
+.gallery button:focus-visible{outline:4px solid var(--azul);outline-offset:4px}
+.gallery figcaption{margin-top:12px;font-weight:600;font-size:.92rem;color:var(--escuro)}
+.note{font-size:.92rem;font-weight:600;margin-top:6px}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:28px}
+.plan{padding:28px;border:4px solid var(--escuro)}
+.plan.free{background:var(--branco);color:var(--escuro)}
+.plan.pro{background:var(--escuro);color:var(--branco)}
+.plan h3{font-family:"Alca",Impact,sans-serif;font-stretch:150%;text-transform:uppercase;font-weight:400;font-size:1.7rem;margin-bottom:.4em}
+.plan ul{padding-left:1.1em}.plan li{margin:.3em 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.card{border:4px solid var(--escuro);padding:22px;background:var(--branco)}
+.card.alt{background:var(--escuro);color:var(--branco)}
+.card p{font-size:.98rem}
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.chip{border:4px solid var(--escuro);padding:6px 16px;font-weight:800;background:var(--branco)}
+.on-dark .chip{border-color:var(--amarelo);background:transparent;color:var(--branco)}
+.priv li{margin:.5em 0}
+.priv ul{list-style:none;padding:0}
+.priv li::before{content:"";display:inline-block;width:12px;height:12px;background:var(--amarelo);margin-right:12px}
+.links{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-weight:700}
+footer{background:var(--escuro);color:var(--branco);padding:36px 0 44px;font-size:.92rem}
+footer .wrap{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+footer img{width:150px}
+footer p{max-width:46em}
+dialog{border:0;background:transparent;padding:0;max-width:min(94vw,1280px);max-height:92vh}
+dialog::backdrop{background:var(--escuro)}
+dialog img{max-height:86vh;width:auto;max-width:100%;margin:0 auto;border:10px solid var(--escuro);border-radius:18px;background:var(--escuro)}
+dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color:var(--escuro);border:4px solid var(--escuro);font:800 1rem "Onest",system-ui;padding:8px 14px;cursor:pointer}
+@media (max-width:900px){
+ .hero .wrap,.cols,.plans{grid-template-columns:1fr}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .mancha{height:30%;top:auto;bottom:0;right:-30px}
+ nav{display:none}
+ header .wrap{justify-content:space-between}
+ .hero-shot .cursor{left:-10px}
+}
+@media (max-width:560px){
+ body{font-size:17px}
+ .grid{grid-template-columns:1fr}
+ .brand img{width:130px}
+ .mancha{height:22%;right:-40px}
+ .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#topo" aria-label="PauloCodex"><img src="img/paulocodex-horizontal-escuro.svg" alt="paulocodex" width="150" height="50"></a>
+  <nav aria-label="Seções">
+   <a href="#galeria">Telas</a><a href="#recursos">Recursos</a><a href="#gratis">Grátis</a><a href="#privacidade">Privacidade</a>
+  </nav>
+  <a class="btn sm" href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases">Ver as Releases</a>
+ </div>
+</header>
+
+<main id="topo">
+<section class="bg-amarelo hero">
+ <img class="mancha" src="img/mancha.svg" alt="">
+ <div class="wrap">
+  <div>
+   <h1 class="alca">Seu acervo<br>na <span class="sel">timeline<i></i><i></i><i></i><i></i></span></h1>
+   <p class="lead">PRISMA é um software desktop (Windows e macOS) com plugin nativo para o DaVinci Resolve. Gerenciador de mídia e estúdio de áudio de alta performance para editores e criadores.</p>
+   <div class="cta-row">
+    <a class="btn" href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases">Ver as Releases</a>
+    <a class="btn ghost" href="#galeria">Ver as telas</a>
+   </div>
+   <p class="cta-note">Gratuito. Código fechado: o repositório público é só a vitrine e a aba Releases.</p>
+  </div>
+  <div class="hero-shot">
+   <div class="win"><img src="img/capturas/01-biblioteca-pad-xy.jpg" alt="PRISMA dentro do DaVinci Resolve com lista de sons, Pad XY, presets de efeitos, ajustes rápidos e botão Inserir no Playhead" width="1400" height="950"></div>
+   <img class="cursor" src="img/cursor-azul.svg" alt="" width="64" height="64">
+  </div>
+ </div>
+</section>
+
+<section class="bg-branco" id="o-que-e">
+ <div class="wrap">
+  <h2 class="alca">O que é o <span class="sel">PRISMA<i></i><i></i><i></i><i></i></span></h2>
+  <div class="cols">
+   <div>
+    <p>O PRISMA indexa dezenas de milhares de arquivos localmente, com waveform interativo, efeitos com Pad XY, fontes online (Artlist, Epidemic Sound, MyInstants), baixador integrado e um plugin nativo dentro do DaVinci Resolve.</p><p>Tudo roda no seu computador. Seu acervo fica no seu disco.</p>
+   </div>
+   <div class="fact">
+    <h3>Em uma linha</h3>
+    <ul>
+     <li>Windows e macOS, mais plugin nativo para o DaVinci Resolve</li>
+     <li>Gratuito, código fechado</li>
+     <li>Indexa dezenas de milhares de arquivos localmente</li>
+     <li>O repositório público é só a vitrine e a aba Releases</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="bg-amarelo" id="galeria">
+ <div class="wrap">
+  <h2 class="alca">A interface <span class="sel">real<i></i><i></i><i></i><i></i></span></h2>
+  <p>Capturas do PRISMA rodando como painel dentro do DaVinci Resolve. Toque numa tela para ampliar.</p>
+  <div class="gallery" role="list">
+   <figure role="listitem"><button type="button" data-src="img/capturas/01-biblioteca-pad-xy.jpg" data-alt="Biblioteca, Pad XY e presets de FX"><div class="win"><img loading="lazy" src="img/capturas/01-biblioteca-pad-xy.jpg" alt="PRISMA dentro do DaVinci Resolve com lista de sons, Pad XY, presets de efeitos, ajustes rápidos e botão Inserir no Playhead" width="1400" height="950"></div></button><figcaption>Biblioteca, Pad XY e presets de FX</figcaption></figure>
+   <figure role="listitem"><button type="button" data-src="img/capturas/02-fontes-online.jpg" data-alt="Fontes online, pastas, waveform e FX"><div class="win"><img loading="lazy" src="img/capturas/02-fontes-online.jpg" alt="PRISMA com fontes online (Artlist, Epidemic Sound, MyInstants), pastas do acervo, player de waveform e motor de FX" width="1400" height="867"></div></button><figcaption>Fontes online, pastas, waveform e FX</figcaption></figure>
+  </div>
+  <p class="note">Capturas reais do plugin. A primeira usa sons de exemplo; na segunda, o nome da timeline foi desfocado. Versões do app podem ter pequenas diferenças visuais.</p>
+ </div>
+</section>
+
+<section class="bg-branco" id="recursos">
+ <div class="wrap">
+  <h2 class="alca">Recursos para <span class="sel">editar<i></i><i></i><i></i><i></i></span></h2>
+  <div class="grid">
+   <div class="card"><h3>Acervo local</h3><p>Indexa dezenas de milhares de arquivos no seu computador e acha tudo por nome, pasta, duração ou BPM.</p></div>
+   <div class="card"><h3>Waveform interativo</h3><p>Veja a onda, clique para navegar, defina entrada e saída e ouça antes de usar.</p></div>
+   <div class="card"><h3>FX com Pad XY</h3><p>Pad XY, presets e ajustes rápidos de pitch, volume, corte e reverb para testar o som antes de inserir.</p></div>
+   <div class="card alt"><h3>Fontes online</h3><p>Navegue por Artlist, Epidemic Sound e MyInstants dentro do mesmo painel.</p></div>
+   <div class="card"><h3>Baixador integrado</h3><p>Baixe áudio por link direto para a pasta do seu acervo, pronto para ouvir e inserir.</p></div>
+   <div class="card"><h3>Plugin nativo para o Resolve</h3><p>Use o PRISMA dentro do DaVinci Resolve e insira o áudio no Playhead da sua timeline.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="bg-amarelo" id="gratis">
+ <div class="wrap">
+  <h2 class="alca">100% <span class="sel">grátis<i></i><i></i><i></i><i></i></span></h2>
+  <p>O PRISMA é gratuito. O código é fechado e este repositório público é só a vitrine e a aba Releases.</p>
+  <div class="plans">
+   <div class="plan free">
+    <h3>O que você leva</h3>
+    <ul>
+     <li>Software desktop para Windows e macOS</li>
+     <li>Plugin nativo para o DaVinci Resolve</li>
+     <li>Acervo local, waveform, FX e baixador integrado</li>
+     <li>Sem cadastro para usar o acervo local</li>
+    </ul>
+   </div>
+   <div class="plan pro">
+    <h3>Como instalar</h3>
+    <p>Os instaladores ficam na aba <a href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases" style="color:var(--amarelo)">Releases</a> do repositório da vitrine. Quando uma versão estiver publicada, ela aparece lá.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="bg-escuro on-dark priv" id="privacidade">
+ <div class="wrap">
+  <h2 class="alca">O acervo é <span class="sel">seu<i></i><i></i><i></i><i></i></span></h2>
+  <div class="cols">
+   <ul>
+    <li>Acervo indexado no seu computador</li>
+    <li>Seus arquivos de mídia não são enviados</li>
+    <li>Fontes online só são acessadas quando você abre a fonte</li>
+   </ul>
+   <div>
+    <p>Esta vitrine não tem código-fonte, chaves nem dados pessoais. O PRISMA acessa serviços de terceiros (Artlist, Epidemic Sound, MyInstants) só quando você os usa; os termos de cada serviço valem para o conteúdo deles.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="bg-amarelo final">
+ <img class="mancha" src="img/mancha.svg" alt="" style="opacity:1">
+ <div class="wrap" style="position:relative;z-index:1">
+  <h2 class="alca">Leve o acervo para a <span class="sel">timeline<i></i><i></i><i></i><i></i></span></h2>
+  <div class="cta-row"><a class="btn" href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases">Ver as Releases</a></div>
+  <div class="links">
+   <a href="https://github.com/Paulothedeveloper/PRISMA-showcase">Repositório da vitrine</a>
+   <a href="mailto:contato@paulocodex.com">contato@paulocodex.com</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="img/paulocodex-horizontal-branco.svg" alt="paulocodex" width="150" height="50">
+  <p>Vitrine aberta do PRISMA: só capturas e informações, sem código-fonte. Artlist, Epidemic Sound, MyInstants e DaVinci Resolve são marcas de seus donos; o PRISMA é independente.</p>
+ </div>
+</footer>
+
+<dialog id="zoom" aria-label="Tela ampliada"><button type="button" id="fechar">Fechar</button><img alt="" id="zoomimg"></dialog>
+<script>
+(function(){
+ var d=document.getElementById('zoom'),i=document.getElementById('zoomimg');
+ if(!d.showModal){return}
+ document.querySelectorAll('.gallery button').forEach(function(b){
+  b.addEventListener('click',function(){i.src=b.dataset.src;i.alt=b.dataset.alt;d.showModal()})
+ });
+ document.getElementById('fechar').addEventListener('click',function(){d.close()});
+ d.addEventListener('click',function(e){if(e.target===d||e.target===i){d.close()}});
+})();
+</script>
+</body>
+</html>
