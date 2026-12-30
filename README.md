@@ -16,15 +16,11 @@ Este repositório é uma **vitrine aberta**: capturas reais da interface e a des
 
 ## Telas
 
-Capturas reais do plugin dentro do DaVinci Resolve. A primeira usa sons de exemplo; na segunda o nome da timeline foi desfocado.
+Captura real do plugin dentro do DaVinci Resolve, com sons de exemplo.
 
 **Biblioteca, Pad XY e presets de FX**
 
 <img src="assets/capturas/01-biblioteca-pad-xy.jpg" width="640" alt="PRISMA dentro do DaVinci Resolve com lista de sons, Pad XY, presets de efeitos, ajustes rápidos e botão Inserir no Playhead">
-
-**Fontes online, pastas, waveform e FX**
-
-<img src="assets/capturas/02-fontes-online.jpg" width="640" alt="PRISMA com fontes online (Artlist, Epidemic Sound, MyInstants), pastas do acervo, player de waveform e motor de FX">
 
 ## Grátis
 
@@ -61,9 +57,7 @@ Seu acervo é indexado no seu computador e seus arquivos de mídia não são env
 
 ## Sobre as imagens
 
-- Capturas reais do plugin do PRISMA no DaVinci Resolve (sons de exemplo na primeira tela).
-- O nome da timeline na segunda captura foi desfocado.
-- A segunda captura é da instalação do autor e mostra Artlist e Epidemic Sound, que são da conta pessoal dele e não vêm na versão pública.
+- Captura real do plugin do PRISMA no DaVinci Resolve, com sons de exemplo.
 - Identidade visual da vitrine: PauloCodex. A fonte Alça e o logo pertencem ao kit da marca PauloCodex (uso só nesta vitrine); a fonte Onest é OFL (`docs/fonts/OFL.txt`).
 
 ---
