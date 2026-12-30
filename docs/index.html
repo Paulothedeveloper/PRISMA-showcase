@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PRISMA: gerenciador de mídia e estúdio de áudio com plugin para DaVinci Resolve</title>
-<meta name="description" content="PRISMA: software desktop para Windows e plugin nativo para DaVinci Resolve. Gerenciador de mídia e estúdio de áudio que indexa dezenas de milhares de arquivos localmente. Grátis, código fechado.">
+<meta name="description" content="PRISMA: programa para Windows, plugin nativo para DaVinci Resolve e aplicativo Android. Gerenciador de mídia e estúdio de áudio que indexa dezenas de milhares de arquivos localmente. Grátis, código fechado.">
 <meta property="og:title" content="PRISMA: gerenciador de mídia e estúdio de áudio com plugin para DaVinci Resolve">
-<meta property="og:description" content="PRISMA: software desktop para Windows e plugin nativo para DaVinci Resolve. Gerenciador de mídia e estúdio de áudio que indexa dezenas de milhares de arquivos localmente. Grátis, código fechado.">
+<meta property="og:description" content="PRISMA: programa para Windows, plugin nativo para DaVinci Resolve e aplicativo Android. Gerenciador de mídia e estúdio de áudio que indexa dezenas de milhares de arquivos localmente. Grátis, código fechado.">
 <meta property="og:image" content="img/social-preview.png">
 <meta name="theme-color" content="#E4FF30">
 <link rel="icon" href="img/favicon.svg">
@@ -96,6 +96,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
 }
 @media (max-width:560px){
  body{font-size:17px}
+ section{scroll-margin-top:72px}
  .grid{grid-template-columns:1fr}
  .brand img{width:130px}
  .mancha{height:22%;right:-40px}
@@ -110,7 +111,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
  <div class="wrap">
   <a class="brand" href="#topo" aria-label="PauloCodex"><img src="img/paulocodex-horizontal-escuro.svg" alt="paulocodex" width="150" height="50"></a>
   <nav aria-label="Seções">
-   <a href="#galeria">Telas</a><a href="#recursos">Recursos</a><a href="#gratis">Grátis</a><a href="#privacidade">Privacidade</a>
+   <a href="#galeria">Telas</a><a href="#recursos">Recursos</a><a href="#gratis">Grátis</a><a href="#celular">Celular</a><a href="#privacidade">Privacidade</a>
   </nav>
   <a class="btn sm" href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe">Baixar</a>
  </div>
@@ -125,7 +126,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
    <p class="lead">PRISMA é um software desktop para Windows (macOS ainda sem instalador) com plugin nativo para o DaVinci Resolve. Gerenciador de mídia e estúdio de áudio de alta performance para editores e criadores.</p>
    <div class="cta-row">
     <a class="btn" href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe">Baixar para Windows</a>
-    <a class="btn ghost" href="#galeria">Ver as telas</a>
+    <a class="btn ghost" href="#celular">Baixar para Android</a>
    </div>
    <p class="cta-note">Gratuito, sem chave. Versão 0.9.374 para Windows 10/11. <a href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/v0.9.374">Notas e SHA256</a>. Código fechado: o repositório público é só a vitrine e a aba Releases.</p>
   </div>
@@ -146,7 +147,7 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
    <div class="fact" data-reveal>
     <h3>Em uma linha</h3>
     <ul>
-     <li>Windows, mais plugin nativo para o DaVinci Resolve</li>
+     <li>Programa para Windows, plugin para o DaVinci Resolve e aplicativo Android</li>
      <li>Gratuito, código fechado</li>
      <li>Indexa dezenas de milhares de arquivos localmente</li>
      <li>O repositório público é só a vitrine e a aba Releases</li>
@@ -201,6 +202,23 @@ dialog button{position:fixed;top:14px;right:14px;background:var(--amarelo);color
     <p><a href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe" style="color:var(--amarelo)">PRISMA-0.9.374-win-x64-setup.exe</a> (Windows 10/11, 64 bits, WebView2). Confira o SHA256 em <a href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/v0.9.374" style="color:var(--amarelo)">SHA256SUMS.txt</a>. O instalador ainda não é assinado: o SmartScreen pode avisar. Fontes online que pedem chave usam a sua chave gratuita (Configurações). Sem versão para macOS por enquanto.</p>
    </div>
   </div>
+ </div>
+</section>
+
+<section class="bg-branco" id="celular">
+ <div class="wrap">
+  <h2 class="alca">PRISMA no <span data-selecao>celular</span></h2>
+  <p>O PRISMA Baixador é o aplicativo Android do PRISMA: salva o vídeo ou o áudio de um link direto na galeria. Tudo roda no aparelho.</p>
+  <div class="grid">
+   <div class="card" data-reveal><h3>1. Baixe o APK</h3><p>Na dúvida, escolha o arquivo universal. Precisa do Android 8 ou mais novo.</p></div>
+   <div class="card" data-reveal><h3>2. Permita a instalação</h3><p>Abra o arquivo no celular e aceite instalar. Ele não está na Play Store, por isso o Android pergunta.</p></div>
+   <div class="card" data-reveal><h3>3. Cole o link</h3><p>Ou use Compartilhar em outro aplicativo. O arquivo aparece em Download/PRISMA.</p></div>
+  </div>
+  <div class="cta-row" style="margin-top:28px">
+   <a class="btn" href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk">Baixar para Android</a>
+   <a class="btn ghost" href="https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/android-v1.4.0">Outros arquivos e SHA256</a>
+  </div>
+  <p class="cta-note">Gratuito. Versão 1.4.0. Baixe apenas o que é seu ou o que você tem permissão para usar.</p>
  </div>
 </section>
 

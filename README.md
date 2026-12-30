@@ -4,11 +4,12 @@
 
 # PRISMA
 
-**gerenciador de mídia e estúdio de áudio para editores e criadores.** Software desktop (Windows; macOS ainda não tem instalador) e plugin nativo para o DaVinci Resolve. Indexa dezenas de milhares de arquivos localmente, com waveform interativo, FX com Pad XY, fontes online (MyInstants, Openverse, Freesound, Pixabay e outras), baixador integrado e plugin dentro do Resolve.
+**gerenciador de mídia e estúdio de áudio para editores e criadores.** Software desktop (Windows; macOS ainda não tem instalador) plugin nativo para o DaVinci Resolve e aplicativo Android. Indexa dezenas de milhares de arquivos localmente, com waveform interativo, FX com Pad XY, fontes online (MyInstants, Openverse, Freesound, Pixabay e outras), baixador integrado e plugin dentro do Resolve.
 
 Este repositório é uma **vitrine aberta**: capturas reais da interface e a descrição dos recursos. Não tem código-fonte do app.
 
 - **[Baixar o PRISMA 0.9.374 para Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)** (gratuito)
+- **[Baixar o PRISMA Baixador 1.4.0 para Android](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk)** (gratuito)
 - Releases: <https://github.com/Paulothedeveloper/PRISMA-showcase/releases>
 - Site: <https://paulocodex.com/prisma>
 - Página: <https://paulothedeveloper.github.io/PRISMA-showcase/>
@@ -34,6 +35,16 @@ Sem chave, sem cadastro e sem prazo: todos os recursos vêm liberados.
 **Baixar:** [PRISMA-0.9.374-win-x64-setup.exe](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe) (veja a [release v0.9.374](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/v0.9.374); confira o SHA256 em `SHA256SUMS.txt`).
 
 **Requisitos:** Windows 10 ou 11, 64 bits, com o WebView2 (já vem no Windows 11). O instalador ainda não tem assinatura digital, então o Windows SmartScreen pode avisar: use "Mais informações" e "Executar assim mesmo". Para as fontes online que pedem chave de API (Giphy, Pixabay, Pexels e outras), você coloca a sua, gratuita, em Configurações. A versão para macOS ainda não foi gerada.
+
+## PRISMA no celular (Android)
+
+O **PRISMA Baixador** salva o vídeo ou o áudio de um link direto na galeria. Tudo roda no aparelho.
+
+1. Baixe o [APK universal](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk). Os arquivos menores, por tipo de aparelho, e o SHA256 estão na [release do Android](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/android-v1.4.0).
+2. Abra o arquivo no celular e permita a instalação.
+3. Cole o link no aplicativo, ou use Compartilhar em outro aplicativo, e escolha vídeo ou áudio.
+
+O arquivo aparece em `Download/PRISMA`. Precisa do Android 8 ou mais novo. Baixe apenas o que é seu ou o que você tem permissão para usar.
 
 ## Recursos
 
@@ -63,5 +74,6 @@ Seu acervo é indexado no seu computador e seus arquivos de mídia não são env
 
 - Free, no license key. Closed-source: this public repo is only the showcase and the Releases tab.
 - **[Download PRISMA 0.9.374 for Windows](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/v0.9.374/PRISMA-0.9.374-win-x64-setup.exe)**. Requires Windows 10/11 x64 with WebView2. The installer is not code-signed yet (SmartScreen may warn). Web sources that need an API key use your own free key (Settings). No macOS build yet.
+- **[Download PRISMA Baixador 1.4.0 for Android](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/download/android-v1.4.0/PRISMA-Baixador-1.4.0-universal.apk)** (Android 8+, free companion app that saves video or audio from a link).
 - Page: <https://paulothedeveloper.github.io/PRISMA-showcase/>
 - Contact: contato@paulocodex.com
