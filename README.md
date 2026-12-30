@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="PRISMA: gerenciador de mídia e estúdio de áudio para editores e criadores." width="100%"></p>
 
+<p align="center"><img src="assets/banner-motion.gif" alt="Animação: uma caixa de seleção desenha as alças em volta de TIMELINE e um cursor azul aponta para ela." width="100%"></p>
+
 # PRISMA
 
 **gerenciador de mídia e estúdio de áudio para editores e criadores.** Software desktop (Windows e macOS) e plugin nativo para o DaVinci Resolve. Indexa dezenas de milhares de arquivos localmente, com waveform interativo, FX com Pad XY, fontes online (Artlist, Epidemic Sound, MyInstants), baixador integrado e plugin dentro do Resolve.
