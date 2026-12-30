@@ -16,11 +16,23 @@ Este repositório é uma **vitrine aberta**: capturas reais da interface e a des
 
 ## Telas
 
-Captura real do plugin dentro do DaVinci Resolve, com sons de exemplo.
+Capturas reais do programa no Windows e do plugin dentro do DaVinci Resolve, com um acervo de exemplo.
 
-**Biblioteca, Pad XY e presets de FX**
+**Programa: biblioteca com sons, vídeos e imagens**
 
-<img src="assets/capturas/01-biblioteca-pad-xy.jpg" width="640" alt="PRISMA dentro do DaVinci Resolve com lista de sons, Pad XY, presets de efeitos, ajustes rápidos e botão Inserir no Playhead">
+<img src="assets/capturas/01-programa-biblioteca.jpg" width="760" alt="Biblioteca do PRISMA no Windows com sons em forma de onda, imagens, vídeos e as pastas do acervo">
+
+**Programa: onda, BPM e detalhes do som**
+
+<img src="assets/capturas/02-programa-som.jpg" width="760" alt="Som aberto no PRISMA com a onda, 104 BPM e os detalhes do arquivo">
+
+**Plugin: busca, prévia e efeitos dentro do DaVinci**
+
+<img src="assets/capturas/03-plugin-efeitos.jpg" width="760" alt="Plugin do PRISMA no DaVinci Resolve com a lista de sons, a onda tocando e o preset Auditório">
+
+**Plugin: som inserido na timeline com o efeito**
+
+<img src="assets/capturas/04-plugin-timeline.jpg" width="760" alt="Timeline do DaVinci Resolve com o som inserido pelo PRISMA numa faixa própria">
 
 ## Grátis
 
@@ -57,7 +69,7 @@ Seu acervo é indexado no seu computador e seus arquivos de mídia não são env
 
 ## Sobre as imagens
 
-- Captura real do plugin do PRISMA no DaVinci Resolve, com sons de exemplo.
+- Capturas reais do programa e do plugin, com um acervo de exemplo.
 - Identidade visual da vitrine: PauloCodex. A fonte Alça e o logo pertencem ao kit da marca PauloCodex (uso só nesta vitrine); a fonte Onest é OFL (`docs/fonts/OFL.txt`).
 
 ---
